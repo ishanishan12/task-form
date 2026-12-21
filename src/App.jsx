@@ -11,8 +11,8 @@ function App() {
 
   return (
     <>
-    {/* <Form/> */}
-    ISHAN KUMAR
+    <Form/>
+    {/* ISHAN KUMAR */}
     {/* <NewForm/>` */}
     {/* <NewInput/> */}
     </>
